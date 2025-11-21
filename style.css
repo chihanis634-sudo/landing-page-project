@@ -1,0 +1,222 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* GLOBAL STYLE */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+}
+
+section {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* HERO SECTION */
+.hero {
+  background: 
+    linear-gradient(to right, rgba(30,60,114,0.7), rgba(42,82,152,0.7)),
+    url("images/hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+  text-align: center;
+  padding: 140px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+/* BUTTON */
+.btn {
+  background: #ff9f1c;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #ff7f00;
+  transform: scale(1.05);
+}
+
+/* SERVICES */
+.services {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.services h2 {
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.service-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* CARDS (Services + Pricing + Testimonials) */
+.service-card,
+.pricing-card,
+.testimonial-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+  width: 260px;
+}
+
+.service-card:hover,
+.pricing-card:hover,
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+/* CONTACT */
+.contact {
+  background: white;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  height: 120px;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: #eee;
+  padding: 20px;
+  text-align: center;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  background: #fff;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.testimonial-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.testimonial-card {
+  font-style: italic;
+}
+
+/* PRICING */
+.pricing {
+  padding: 70px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.pricing h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #1e3c72;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.pricing-card {
+  max-width: 350px;
+  margin: 10px auto;
+}
+
+.pricing-card .price {
+  font-size: 2rem;
+  color: #1e3c72;
+  margin: 10px 0;
+}
+
+/* Premium card مميزة أكثر */
+.pricing-card:nth-child(2) {
+  background: #1e3c72;
+  color: #fff;
+}
+
+.pricing-card:nth-child(2) .btn {
+  background: #ff9900;
+  color: #fff;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.7rem;
+    line-height: 2.3rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .hero {
+    padding: 100px 20px;
+  }
+
+  .pricing-card,
+  .testimonial-card,
+  .service-card {
+    width: 100%;
+  }
+
+  .btn {
+    padding: 14px 28px;
+    font-size: 1rem;
+  }
+}
